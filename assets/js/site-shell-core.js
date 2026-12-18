@@ -14,6 +14,7 @@
     + '    <ul class="siteNav__list">'
     + '      <li><a href="/">Home</a></li>'
     + '      <li><a href="/rannta-network.html">RANNTA Network</a></li>'
+    + '      <li><a href="/rannta-pqsi.html">RANNTA PQSI</a></li>'
     + '      <li><a href="/routex.html">RouteX</a></li>'
     + '      <li><a href="/sentinel">Sentinel</a></li>'
     + '      <li><a href="/what-is-rannta.html">RANNTA</a></li>'

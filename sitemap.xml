@@ -243,4 +243,10 @@
     <priority>0.85</priority>
   </url>
 
+  <url>
+    <loc>https://rannta.com/rannta-pqsi.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>
